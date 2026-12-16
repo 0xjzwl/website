@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#041525">
+  <title>Ithaca Trading</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-4%20-4%20114%20114%22%20fill%3D%22%23fcf5e5%22%3E%3Crect%20x%3D%22-4%22%20y%3D%22-4%22%20width%3D%22114%22%20height%3D%22114%22%20rx%3D%2223%22%20fill%3D%22%23061d2b%22%2F%3E%3Cg%20transform%3D%22translate(0%201)%22%3E%0A%3Ccircle%20cx%3D%2253%22%20cy%3D%2221%22%20r%3D%2216%22%20fill%3D%22%23f3c985%22%2F%3E%0A%3Cpath%20fill%3D%22%2386d9ca%22%20d%3D%22M3%2042Q6%2029%2018%2018L60%2057H2Q1%2049%203%2042ZM7%2074Q5%2070%203%2063H67L79%2074Z%22%2F%3E%0A%3Cpath%20d%3D%22M104%2057H70L57%2045L88%2018Q106%2034%20104%2057ZM103%2063Q102%2070%2098%2074H89L77%2063ZM11%2080H95Q91%2086%2083%2092H23Q16%2087%2011%2080ZM32%2098H74Q53%20108%2032%2098Z%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E">
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(#041525, #134458 74%, #031727);
+      color: #fcf5e5;
+    }
+    main {
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      height: 100dvh;
+      isolation: isolate;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      pointer-events: none;
+    }
+    h1 {
+      margin: 0;
+      width: min(39vw, 620px, 120vh);
+      line-height: 0;
+    }
+    svg { display: block; width: 100%; }
+    @media (max-aspect-ratio: 4/3) {
+      h1 { width: min(57vw, 560px); }
+    }
+    @media (max-aspect-ratio: 4/5) {
+      h1 { width: 74vw; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas aria-hidden="true"></canvas>
+    <h1>
+      <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ithaca Trading" viewBox="-4 -4 378 116.59" fill="currentColor">
+        <g transform="translate(0 1)">
+<circle cx="53" cy="21" r="16" fill="#f3c985"/>
+<path fill="#86d9ca" d="M3 42Q6 29 18 18L60 57H2Q1 49 3 42ZM7 74Q5 70 3 63H67L79 74Z"/>
+<path d="M104 57H70L57 45L88 18Q106 34 104 57ZM103 63Q102 70 98 74H89L77 63ZM11 80H95Q91 86 83 92H23Q16 87 11 80ZM32 98H74Q53 108 32 98Z"/>
+</g><path transform="translate(130.461 69.872) scale(0.981138)" d="M2.59 -63.96L2.59 -66.21L32.86 -66.21L32.86 -63.96L31.45 -63.96Q26.56 -63.96 25.05 -63.16Q23.54 -62.35 23.02 -60.16Q22.51 -57.96 22.51 -49.71L22.51 -17.24Q22.51 -9.42 22.88 -7.01Q23.24 -4.59 24.83 -3.42Q26.42 -2.25 30.91 -2.25L32.86 -2.25L32.86 -0L2.59 -0L2.59 -2.25L4.54 -2.25Q8.79 -2.25 10.42 -3.32Q12.06 -4.39 12.5 -6.67Q12.94 -8.94 12.94 -17.24L12.94 -49.71Q12.94 -57.62 12.5 -59.91Q12.06 -62.21 10.55 -63.09Q9.03 -63.96 4 -63.96ZM60.84 -37.74L48.78 -37.74L48.78 -13.57Q48.78 -8.01 49.27 -6.08Q49.76 -4.15 51.34 -2.98Q52.93 -1.81 54.74 -1.81Q58.25 -1.81 60.84 -5.81L62.4 -4.88Q60.89 -1.66 57.94 -0.02Q54.98 1.61 51.96 1.61Q48.44 1.61 45.78 -0.46Q43.12 -2.54 42.46 -5.32Q41.8 -8.11 41.8 -15.09L41.8 -37.74L35.99 -37.74L35.99 -39.99Q39.99 -40.09 43.17 -43.36Q46.34 -46.63 47.22 -52.54L48.78 -52.54L48.78 -39.99L60.84 -39.99ZM76.86 -33.4Q79.79 -37.5 83.43 -39.55Q87.06 -41.6 91.41 -41.6Q96.34 -41.6 99.59 -39.55Q102.84 -37.5 103.81 -34.5Q104.79 -31.49 104.79 -24.76L104.79 -13.72Q104.79 -6.69 105.06 -5.18Q105.33 -3.66 106.64 -2.95Q107.96 -2.25 111.53 -2.25L111.53 -0L90.87 -0L90.87 -2.25L91.8 -2.25Q95.37 -2.25 96.42 -3.27Q97.46 -4.3 97.64 -5.69Q97.81 -7.08 97.81 -13.72L97.81 -25.73Q97.81 -30.71 97.22 -33.11Q96.63 -35.5 94.46 -37.06Q92.29 -38.62 89.02 -38.62Q85.21 -38.62 82.18 -36.4Q79.15 -34.18 76.86 -29.74L76.86 -13.72Q76.86 -6.98 77.08 -5.42Q77.3 -3.86 78.57 -3.05Q79.84 -2.25 83.21 -2.25L83.21 -0L62.89 -0L62.89 -2.25L63.92 -2.25Q67.44 -2.25 68.49 -3.25Q69.54 -4.25 69.71 -5.64Q69.88 -7.03 69.88 -13.72L69.88 -53.56Q69.88 -59.62 68.73 -61.23Q67.58 -62.84 63.24 -62.84L63.24 -65.09Q70.8 -65.09 75.83 -67.14L76.86 -67.14ZM155.72 -7.32L157.53 -7.32Q157.09 1.03 149.32 1.03Q146 1.03 144.07 -0.73Q142.14 -2.49 141.56 -5.96Q136.68 -2.49 132.65 -0.73Q128.62 1.03 125.45 1.03Q121.39 1.03 118.46 -1.32Q115.53 -3.66 115.53 -7.52Q115.53 -12.55 120.44 -16.31Q125.35 -20.07 133.99 -23.63L141.56 -26.71L141.56 -28.66Q141.56 -32.81 141.02 -34.67Q140.48 -36.52 138.24 -37.99Q135.99 -39.45 132.33 -39.45Q125.01 -39.45 124.18 -34.57Q123.39 -29.59 120.07 -29.59Q117.1 -29.59 117.1 -32.42Q117.1 -35.21 121.05 -38.4Q125.01 -41.6 133.36 -41.6Q139.56 -41.6 142.97 -39.65Q146.39 -37.7 147.49 -35.21Q148.59 -32.71 148.59 -27.59L148.59 -11.43Q148.59 -5.76 149.18 -4.15Q149.76 -2.54 151.71 -2.54Q154.94 -2.54 155.72 -7.32ZM141.56 -24.41L136.24 -22.27Q123.64 -17.14 123.64 -9.38Q123.64 -6.3 125.25 -4.42Q126.86 -2.54 129.45 -2.54Q131.74 -2.54 134.77 -4.05Q137.8 -5.57 141.56 -8.59ZM194.78 -9.77L196.93 -9.77Q193.61 1.61 180.33 1.61Q171.79 1.61 165.95 -4.2Q160.12 -10.01 160.12 -19.58Q160.12 -29.39 166.41 -35.5Q172.71 -41.6 181.31 -41.6Q186.48 -41.6 190.83 -39.33Q195.17 -37.06 195.17 -33.79Q195.17 -32.57 194.37 -31.49Q193.56 -30.42 192.05 -30.42Q188.83 -30.42 188.09 -34.18Q187.51 -37.01 186.29 -38.13Q185.02 -39.26 181.36 -39.26Q174.81 -39.26 171.52 -34.72Q168.22 -30.18 168.22 -21.04Q168.22 -11.62 171.76 -6.3Q175.3 -0.98 182.48 -0.98Q192.15 -0.98 194.78 -9.77ZM241.32 -7.32L243.12 -7.32Q242.69 1.03 234.92 1.03Q231.6 1.03 229.67 -0.73Q227.74 -2.49 227.16 -5.96Q222.28 -2.49 218.25 -0.73Q214.22 1.03 211.04 1.03Q206.99 1.03 204.06 -1.32Q201.13 -3.66 201.13 -7.52Q201.13 -12.55 206.04 -16.31Q210.95 -20.07 219.59 -23.63L227.16 -26.71L227.16 -28.66Q227.16 -32.81 226.62 -34.67Q226.08 -36.52 223.84 -37.99Q221.59 -39.45 217.93 -39.45Q210.61 -39.45 209.78 -34.57Q208.99 -29.59 205.67 -29.59Q202.7 -29.59 202.7 -32.42Q202.7 -35.21 206.65 -38.4Q210.61 -41.6 218.96 -41.6Q225.16 -41.6 228.57 -39.65Q231.99 -37.7 233.09 -35.21Q234.19 -32.71 234.19 -27.59L234.19 -11.43Q234.19 -5.76 234.78 -4.15Q235.36 -2.54 237.31 -2.54Q240.54 -2.54 241.32 -7.32ZM227.16 -24.41L221.84 -22.27Q209.24 -17.14 209.24 -9.38Q209.24 -6.3 210.85 -4.42Q212.46 -2.54 215.05 -2.54Q217.34 -2.54 220.37 -4.05Q223.4 -5.57 227.16 -8.59Z"/><path transform="translate(135.774 108.106) scale(0.282577)" d="M0.8 -71.4L58.6 -71.4L58.6 -60.6L35.9 -60.6L35.9 -0L23.4 -0L23.4 -60.6L0.8 -60.6ZM118.9 -71.4L153 -71.4Q164.8 -71.4 170.7 -66.3Q176.6 -61.2 176.6 -52.1Q176.6 -47 175.1 -43.65Q173.6 -40.3 171.6 -38.25Q169.6 -36.2 167.65 -35.3Q165.7 -34.4 164.8 -34.1L164.8 -33.9Q166.4 -33.7 168.25 -32.9Q170.1 -32.1 171.7 -30.35Q173.3 -28.6 174.35 -25.8Q175.4 -23 175.4 -18.8Q175.4 -12.5 176.35 -7.35Q177.3 -2.2 179.3 -0L165.9 -0Q164.5 -2.3 164.25 -5.1Q164 -7.9 164 -10.5Q164 -15.4 163.4 -18.95Q162.8 -22.5 161.2 -24.85Q159.6 -27.2 156.85 -28.3Q154.1 -29.4 149.8 -29.4L131.4 -29.4L131.4 -0L118.9 -0ZM131.4 -38.9L151.9 -38.9Q157.9 -38.9 161 -41.75Q164.1 -44.6 164.1 -50.3Q164.1 -53.7 163.1 -55.85Q162.1 -58 160.35 -59.2Q158.6 -60.4 156.35 -60.8Q154.1 -61.2 151.7 -61.2L131.4 -61.2ZM257.4 -71.4L270.7 -71.4L298.2 -0L284.8 -0L278.1 -18.9L249.6 -18.9L242.9 -0L230 -0ZM253 -28.4L274.8 -28.4L264.1 -59.1L263.8 -59.1ZM357 -71.4L386.6 -71.4Q394.8 -71.4 400.8 -68.6Q406.8 -65.8 410.6 -60.95Q414.4 -56.1 416.25 -49.6Q418.1 -43.1 418.1 -35.7Q418.1 -28.3 416.25 -21.8Q414.4 -15.3 410.6 -10.45Q406.8 -5.6 400.8 -2.8Q394.8 -0 386.6 -0L357 -0ZM369.5 -10.2L381.8 -10.2Q389.1 -10.2 393.75 -12.15Q398.4 -14.1 401.05 -17.55Q403.7 -21 404.65 -25.65Q405.6 -30.3 405.6 -35.7Q405.6 -41.1 404.65 -45.75Q403.7 -50.4 401.05 -53.85Q398.4 -57.3 393.75 -59.25Q389.1 -61.2 381.8 -61.2L369.5 -61.2ZM481.2 -71.4L493.7 -71.4L493.7 -0L481.2 -0ZM560.5 -71.4L573.7 -71.4L606.3 -18.8L606.5 -18.8L606.5 -71.4L618.4 -71.4L618.4 -0L605.2 -0L572.7 -52.5L572.4 -52.5L572.4 -0L560.5 -0ZM747.5 -0L739.5 -0L737.6 -8.4Q732.6 -2.7 727.6 -0.5Q722.6 1.7 716.1 1.7Q708.1 1.7 701.75 -1.25Q695.4 -4.2 691 -9.3Q686.6 -14.4 684.25 -21.2Q681.9 -28 681.9 -35.7Q681.9 -43.3 684.25 -50.1Q686.6 -56.9 691 -62Q695.4 -67.1 701.75 -70.1Q708.1 -73.1 716.1 -73.1Q721.9 -73.1 727.15 -71.55Q732.4 -70 736.5 -66.95Q740.6 -63.9 743.3 -59.3Q746 -54.7 746.7 -48.7L734.5 -48.7Q734 -52.2 732.35 -54.85Q730.7 -57.5 728.2 -59.3Q725.7 -61.1 722.6 -62Q719.5 -62.9 716.1 -62.9Q710.4 -62.9 706.25 -60.6Q702.1 -58.3 699.5 -54.45Q696.9 -50.6 695.65 -45.7Q694.4 -40.8 694.4 -35.7Q694.4 -30.6 695.65 -25.7Q696.9 -20.8 699.5 -16.95Q702.1 -13.1 706.25 -10.8Q710.4 -8.5 716.1 -8.5Q720.9 -8.4 724.6 -9.75Q728.3 -11.1 730.85 -13.65Q733.4 -16.2 734.7 -19.9Q736 -23.6 736.1 -28.1L717.1 -28.1L717.1 -37.6L747.5 -37.6Z"/>
+      </svg>
+    </h1>
+  </main>
+  <script>
+    'use strict';
+    const canvas = document.querySelector('canvas');
+    const ctx = canvas.getContext('2d', {alpha: false});
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const {sin, cos} = Math;
+    let width, height, horizon, sea;
+    let frameId, lastFrame = 0, time = 2.7;
+
+    // Fixed positions keep the small ripples continuous through resizes.
+    let seed = 520;
+    function random() {
+      seed = seed * 16807 % 2147483647;
+      return seed / 2147483647;
+    }
+    const ripples = Array.from({length: 420}, () => ({
+      x: random(), y: random(), phase: random() * 35, length: random() * .044
+    }));
+
+    function glow(radius, color) {
+      const light = ctx.createRadialGradient(width / 2, horizon, 0, width / 2, horizon, radius);
+      light.addColorStop(0, color);
+      light.addColorStop(1, color.slice(0, 7) + '00');
+      ctx.fillStyle = light;
+      ctx.fillRect(0, 0, width, horizon);
+    }
+
+    function drawShore() {
+      const sky = ctx.createLinearGradient(0, 0, 0, height);
+      sky.addColorStop(0, '#041525');
+      sky.addColorStop(1/3, '#072635');
+      sky.addColorStop(2/3, '#134458');
+      sky.addColorStop(1, '#0b303d');
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+      glow(Math.min(width, height) * .88, '#478b932d');
+      glow(height * .18, '#ffb66c20');
+
+      const colors = ['#235064', '#183e52', '#103448', '#0c2b40', '#081f30'];
+      // Keep the headlands below the wordmark on narrow screens.
+      const rise = Math.min(height, width * .75);
+      for (let bank = 0; bank < 2; bank++) {
+        ctx.save();
+        if (bank) {
+          ctx.translate(width, 0);
+          ctx.scale(-1, 1);
+        }
+        colors.forEach((color, i) => {
+          const span = width * (.46 - .052 * i - .026 * bank);
+          const base = horizon + rise * .018 * i;
+          const high = rise * (.41 - .037 * i + .03 * bank);
+          const phase = i * 1.52 + bank * 2;
+          ctx.beginPath();
+          ctx.moveTo(0, base);
+          for (let j = 0; j <= 170; j++) {
+            const u = j / 170;
+            const ridge = .89 + .09 * sin(u * 13 + phase) + .055 * cos(u * 21 + phase)
+              + .021 * sin(u * 53 + phase) + .005 * cos(u * 140);
+            ctx.lineTo(u * span, base - high * ridge * (1 - u) ** 1.58);
+          }
+          ctx.lineTo(span, base);
+          ctx.closePath();
+          ctx.fillStyle = color;
+          ctx.fill();
+          ctx.strokeStyle = '#87e2d133';
+          ctx.lineWidth = .6;
+          ctx.stroke();
+        });
+        ctx.restore();
+      }
+    }
+
+    function drawWater() {
+      const depth = height - horizon;
+      ctx.fillStyle = sea;
+      ctx.fillRect(0, horizon, width, depth);
+      const thickness = Math.max(.6, Math.min(width, height) * .0016);
+      for (let row = 0; row < 68; row++) {
+        const u = row / 68;
+        const y = horizon + depth * u * u;
+        const drift = .032 * sin(1.7 * time + row * 7.7) + .022 * cos(row * 19 + time * .64);
+        const x = width * (.5 + drift);
+        const reach = width * (.02 + .092 * sin(72 * row + time * .62) ** 2);
+        const glint = ctx.createLinearGradient(x - reach, y, x + reach, y);
+        glint.addColorStop(0, '#e9c48500');
+        glint.addColorStop(.5, '#ffdfae');
+        glint.addColorStop(1, '#e9c48500');
+        ctx.globalAlpha = (.39 + .22 * sin(time * 1.2 + row)) * (1 - u * .97);
+        ctx.fillStyle = glint;
+        ctx.fillRect(x - reach, y, reach * 2, thickness);
+      }
+      ctx.fillStyle = '#92decf';
+      for (const ripple of ripples) {
+        ctx.globalAlpha = .13 * (1 + sin(ripple.phase + time * 1.4));
+        const start = ((ripple.x + time * .003) % 1) * (width * 1.05) - width * .05;
+        ctx.fillRect(start, horizon + ripple.y * depth, width * ripple.length, thickness);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function resize() {
+      width = canvas.clientWidth;
+      height = canvas.clientHeight;
+      if (!width || !height) return;
+      const scale = Math.min(devicePixelRatio, 2, 3840 / Math.max(width, height));
+      canvas.width = Math.round(width * scale);
+      canvas.height = Math.round(height * scale);
+      ctx.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
+      horizon = Math.round(canvas.height * .74) * height / canvas.height;
+      sea = ctx.createLinearGradient(0, horizon, 0, height);
+      sea.addColorStop(0, '#1b5261');
+      sea.addColorStop(.24, '#0e3547');
+      sea.addColorStop(1, '#031727');
+      drawShore();
+      drawWater();
+    }
+
+    function animate(now) {
+      if (now - lastFrame >= 1000 / 30) {
+        time += Math.min(.1, (now - lastFrame) / 1000);
+        lastFrame = now;
+        drawWater();
+      }
+      frameId = requestAnimationFrame(animate);
+    }
+
+    function updateMotion() {
+      cancelAnimationFrame(frameId);
+      if (!document.hidden && !reducedMotion.matches) {
+        lastFrame = performance.now();
+        frameId = requestAnimationFrame(animate);
+      }
+    }
+
+    window.addEventListener('resize', resize);
+    document.addEventListener('visibilitychange', updateMotion);
+    reducedMotion.addEventListener('change', updateMotion);
+    resize();
+    updateMotion();
+  </script>
+</body>
+</html>
